@@ -1,0 +1,32 @@
+{
+  "motor_design": {
+    "tau": 0.125,
+    "Kc": 13,
+    "lag": 0.013,
+    "delay": 2,
+    "effort": 20,
+    "increment": 1,
+    "angle": 0.05,
+    "rate": 1,
+    "arm": 0.25,
+    "velocity": 3,
+    "dob": 16,
+    "qomega": 2
+  },
+  "load_limit_duty": 70,
+  "virtual_limit_duty": 220,
+  "physical_limit_duty": 240,
+  "observer_fraction_bits": 24,
+  "controller_fraction_bits": 28,
+  "energy_enabled": true,
+  "energy_both_halves": true,
+  "energy_braking_memory": true,
+  "capture_prediction_enabled": false,
+  "capture_brake_stop_rad_s": 4,
+  "capture_brake_max_samples": 50,
+  "status": "v70 frozen offline candidate; hardware acceptance pending",
+  "energy_strategy": "event PI with near-top overspeed memory; positive lower-half pump, negative both-half braking",
+  "capture_phase_limit": 48066,
+  "reference_feedforward_enabled": true,
+  "tracking_ramped_integral_enabled": true
+}

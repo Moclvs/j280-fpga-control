@@ -1,0 +1,13 @@
+{
+  "version": "v79",
+  "sample_period_s": 0.003,
+  "phase_step": 12,
+  "amplitude_counts": 90,
+  "smooth_wave_shift": 4,
+  "edge_and_position_shift": 5,
+  "planner": "per_wave_stateful",
+  "triangle": {"fraction_bits": 12, "velocity_q12": 268, "acceleration_q12": 4, "preview_phase": 804, "error_shift": 6, "output_filter_shift": 4},
+  "square": {"profile": "cubic_smoothstep", "fraction_bits": 12, "endpoint_q12": 365760, "interpolation_fraction_bits": 16, "lut_intervals": 256, "output_filter_shift": 5, "edge_boundaries": [0, 8192, 24576, 40960, 57344, 65536]},
+  "entry": "Each waveform selection arms a one-done barrier: hold ref2 and phase zero, reset planner velocity and filter preload, then start the new waveform. Position is retained; velocity continuity is not promised. This covers events arriving within the ROM/product pipeline latency before done.",
+  "scope": "At 1080 arm counts/revolution, the nominal 30-degree waveform scale is 90 counts. Sine and sinc use two-stage smoothing. Triangle uses Q12 previewed acceleration-limited motion and a 1/16 output filter. Square uses cubic smoothstep edges, endpoint holds and a 1/32 output filter. The normalized raw ROM and 16.384-second period are retained."
+}

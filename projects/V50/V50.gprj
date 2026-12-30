@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2A-55C" pn="GW2A-LV55PG484C8/I7">gw2a55c-005</Device>
+    <FileList>
+        <File path="src/top_v50.v" type="file.verilog" enable="1"/>
+        <File path="src/rip_core.v" type="file.verilog" enable="1"/>
+        <File path="src/balance69.v" type="file.verilog" enable="1"/>
+        <File path="../TEST/src/uart_rx.v" type="file.verilog" enable="1"/>
+        <File path="src/v50_telemetry.v" type="file.verilog" enable="1"/>
+        <File path="src/keypad4x4.v" type="file.verilog" enable="1"/>
+        <File path="src/clk_div.v" type="file.verilog" enable="1"/>
+        <File path="src/lcd_driver.v" type="file.verilog" enable="1"/>
+        <File path="src/ui_snapshot.v" type="file.verilog" enable="1"/>
+        <File path="src/ui_core61.v" type="file.verilog" enable="1"/>
+        <File path="src/ui_data61.v" type="file.verilog" enable="1"/>
+        <File path="src/lcd_dash61.v" type="file.verilog" enable="1"/>
+        <File path="../TEST/src/adc.v" type="file.verilog" enable="1"/>
+        <File path="../TEST/src/encoder.v" type="file.verilog" enable="1"/>
+        <File path="../TEST/src/motor_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="../TEST/src/uart_tx.v" type="file.verilog" enable="1"/>
+        <File path="src/fo_rip_top.cst" type="file.cst" enable="1"/>
+        <File path="src/top.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>

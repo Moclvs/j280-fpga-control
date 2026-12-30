@@ -1,0 +1,8 @@
+{
+  "overrides": {"effort": 3, "increment": 0.8, "velocity": 0.4, "arm": 0.15},
+  "maximum_mix": 8,
+  "integral_mix": 16,
+  "integral_execution_scale": 512,
+  "integral_tolerance_rad_s": 1.0,
+  "status": "v80 fixed-position feedback; 1080 counts/revolution"
+}

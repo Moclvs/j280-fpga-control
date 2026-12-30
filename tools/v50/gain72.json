@@ -1,0 +1,29 @@
+{
+  "version": "v79",
+  "profile": "angle18",
+  "enabled": true,
+  "enter_abs_psi_bam": 3277,
+  "exit_abs_psi_bam": 1638,
+  "weight_denominator": 16,
+  "weight_step": 1,
+  "weak_K": [
+    -4901,
+    -146536,
+    -11362,
+    -7296606,
+    2328922,
+    2258185,
+    35632483
+  ],
+  "controller_fraction_bits": 28,
+  "origin": "Physical design of the v69 large-angle profile, recomputed in current encoder units",
+  "motor_design_overrides": {
+    "arm": 0.5
+  },
+  "source_sha256": {
+    "coeff69.json": "62057369eef9f3f714146d159b968f02bb6858e3d45495add38f49db18c8d6b7",
+    "design69.py": "0ff46f25a7b460b134e072251046e62e1c868f99be516ce8626a2ec0ac2cc001",
+    "encoder_scale79.py": "d175575218d4aab9691a489db85e5bb597ccfec044599ffbaf75b5ff9c33835c",
+    "generate_gain72.py": "f9a4b883d4e609c78b58b410b05472d9035049d897cbe8ba0fb77be67d1c97de"
+  }
+}

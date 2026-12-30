@@ -1,0 +1,26 @@
+{
+  "motor_design": {
+    "tau": 0.125,
+    "Kc": 13,
+    "lag": 0.013,
+    "delay": 2,
+    "effort": 20,
+    "increment": 1,
+    "angle": 0.05,
+    "rate": 1,
+    "arm": 0.35,
+    "velocity": 3,
+    "dob": 16,
+    "qomega": 2
+  },
+  "controller_fraction_bits": 28,
+  "K": [
+    -5159,
+    -155736,
+    -16217,
+    -7998541,
+    2397623,
+    2322813,
+    36052052
+  ]
+}

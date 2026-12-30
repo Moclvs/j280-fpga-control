@@ -1,0 +1,6 @@
+# Keep RTL, ROM and generated coefficient files byte-identical for the SHA-256 checks.
+* -text
+*.md text eol=lf
+*.mp4 binary
+*.png binary
+*.jpg binary
